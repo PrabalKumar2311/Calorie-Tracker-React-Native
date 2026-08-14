@@ -28,21 +28,21 @@ export default function TabLayout() {
       />
 
       <Tabs.Screen
-        name="add-meal"
-        options={{
-          title: "Add Meal",
-          tabBarIcon: ({ color, size }) => (
-            <Ionicons name="add-circle" color={color} size={size} />
-          ),
-        }}
-      />
-
-      <Tabs.Screen
         name="meals"
         options={{
           title: "Meals",
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="list" color={color} size={size} />
+          ),
+        }}
+      />
+
+      <Tabs.Screen
+        name="add-meals"
+        options={{
+          title: "Add Meal",
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="add-circle-outline" color={color} size={size} />
           ),
         }}
       />
