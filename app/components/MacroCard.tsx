@@ -42,7 +42,7 @@ const styles = StyleSheet.create({
   card: {
     borderRadius: 12,
     padding: 16,
-    width: "47%",
+    flex: 1,
     borderLeftWidth: 4,
   },
   value: {

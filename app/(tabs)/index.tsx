@@ -1,5 +1,5 @@
-import { Link } from "expo-router";
 import { ScrollView, Text } from "react-native";
+import RecentMeals from "../components/ RecentMeals";
 import HomeHeader from "../components/HomeHeader";
 import MacroGrid from "../components/MacroGrid";
 import useTheme from "../hooks/useTheme";
@@ -19,10 +19,13 @@ export default function Index() {
         MacroZone
         <HomeHeader />
       </Text>
-
       <MacroGrid />
 
-      <Link
+      {/* <MealItem name={""} calories={0} protein={0} carbs={0} fat={0} /> */}
+
+      <RecentMeals />
+
+      {/* <Link
         href="/meals"
         style={{
           color: colors.primary,
@@ -31,7 +34,7 @@ export default function Index() {
         }}
       >
         Go to Meals
-      </Link>
+      </Link> */}
     </ScrollView>
   );
 }

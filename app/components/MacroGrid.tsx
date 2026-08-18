@@ -14,6 +14,7 @@ export default function MacroGrid() {
 
 const styles = StyleSheet.create({
   grid: {
+    flex: 1,
     flexDirection: "row",
     flexWrap: "wrap",
     gap: 12,
