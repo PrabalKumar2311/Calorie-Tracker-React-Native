@@ -1,4 +1,5 @@
 import { Ionicons } from "@expo/vector-icons";
+import { BlurView } from "expo-blur";
 import { Tabs } from "expo-router";
 import useTheme from "../hooks/useTheme";
 
@@ -10,9 +11,21 @@ export default function TabLayout() {
       screenOptions={{
         headerShown: false,
         tabBarStyle: {
-          backgroundColor: colors.background,
-          borderTopColor: colors.surface,
+          position: "absolute",
+          backgroundColor: "transparent",
+          borderTopWidth: 0,
+          // borderTopColor: colors.surface,
+          elevation: 0,
         },
+
+        tabBarBackground: () => (
+          <BlurView
+            intensity={50}
+            tint={colors.isDark === "dark" ? "dark" : "light"}
+            style={{ flex: 1 }}
+          />
+        ),
+
         tabBarActiveTintColor: colors.primary,
         tabBarInactiveTintColor: colors.textSecondary,
       }}
